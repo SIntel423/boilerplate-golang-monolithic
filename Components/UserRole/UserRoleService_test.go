@@ -44,7 +44,7 @@ func TestUserRoleService_AttachRole(t *testing.T) {
 	require.NotNil(t, role)
 	require.Equal(t, role.Name, roleName)
 
-	attachRoleToUserRequest := RequestAttach.AttachRole{UserId: user.ID.Hex(), RoleId: role.ID.Hex()}
+	attachRoleToUserRequest := RequestAttach.AttachRole{UserId: user.ID.Hex(), RoleId: role.Id.Hex()}
 	userAttachedRole, err := userRoleService.AttachRole(attachRoleToUserRequest)
 	require.NoError(t, err)
 	require.NotEmpty(t, userAttachedRole)
@@ -70,7 +70,7 @@ func TestUserRoleService_DetachRole(t *testing.T) {
 	require.NotNil(t, role)
 	require.Equal(t, role.Name, roleName)
 
-	attachRoleToUserRequest := RequestAttach.AttachRole{UserId: user.ID.Hex(), RoleId: role.ID.Hex()}
+	attachRoleToUserRequest := RequestAttach.AttachRole{UserId: user.ID.Hex(), RoleId: role.Id.Hex()}
 	userAttachedRole, err := userRoleService.AttachRole(attachRoleToUserRequest)
 	require.NoError(t, err)
 	require.NotEmpty(t, userAttachedRole)
